@@ -1,0 +1,20 @@
+// اضافه کنید به package.json موجود:
+
+{
+  "scripts": {
+    "build:expo": "BUILD_TARGET=expo node scripts/build.js",
+    "build:cloudflare": "BUILD_TARGET=cloudflare node scripts/build.js",
+    "dev:expo": "node --loader tsx src/server.ts",
+    "start:expo": "node dist/_expo/server.js",
+    "dev:expo:watch": "nodemon --exec 'node --loader tsx' src/server.ts"
+  },
+  "dependencies": {
+    "fastify": "^4.24.0",
+    "ws": "^8.14.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.9",
+    "tsx": "^4.7.0",
+    "nodemon": "^3.0.1"
+  }
+}
